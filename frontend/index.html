@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Generation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>AI Video Generation</h1>
+    <div id="app">
+        <h2>Video Generation</h2>
+        <input type="text" id="prompt-input" placeholder="Enter your prompt here...">
+        <button id="generate-video-btn">Generate Video</button>
+        <video id="generated-video" controls></video>
+        <hr>
+        <h2>Script Generation</h2>
+        <textarea id="idea-input" placeholder="Enter your idea here..."></textarea>
+        <button id="generate-script-btn">Generate Script</button>
+        <pre id="script-output"></pre>
+        <hr>
+        <h2>Video Editing</h2>
+        <button id="split-video-btn">Split Video</button>
+        <ul id="scene-list"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
